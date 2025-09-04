@@ -1,0 +1,25 @@
+h1{
+    background-color:lightblue;
+    border:5px solid;
+    border-color:navy;
+    padding:10px;
+}
+p{
+    background-color:lightgreen;
+    border:2px dashed;
+    border-color:darkgreen;
+    padding:5px;
+}
+div{
+    background-color:pink;
+    border:10px double;
+    margin:20px;
+    border-color:darkmagenta;
+    padding:10px;
+}
+ul{
+    background-color:lightyellow;
+    border:3px dotted;
+    border-color:orange;
+}
+
